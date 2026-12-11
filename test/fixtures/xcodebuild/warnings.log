@@ -1,0 +1,4 @@
+/Users/me/App/ImageCache.swift:9:13: warning: capture of 'cache' with non-sendable type 'ImageCache' in a '@Sendable' closure
+/Users/me/App/ImageCache.swift:9:13: warning: capture of 'cache' with non-sendable type 'ImageCache' in a '@Sendable' closure
+
+** BUILD SUCCEEDED **

@@ -1,0 +1,4 @@
+auto: xcodebuild · test-failure.log · 10 lines (pass script to override)
+1 error · 1 failed test · TEST FAILED
+/Users/me/AppTests/FooTests.swift:42 -[AppTests.FooTests testBar] : XCTAssertEqual failed: ("1") is not equal to ("2") -
+test: AppTests.FooTests.testBar()

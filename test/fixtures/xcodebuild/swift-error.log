@@ -1,0 +1,22 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild build -scheme App -destination 'generic/platform=iOS'
+
+/Users/me/App/ContentView.swift:9:13: error: cannot find 'foo' in scope
+    foo()
+    ^
+/Users/me/App/AppDelegate.swift:20:5: warning: initialization of immutable value 'x' was never used; consider replacing with assignment to '_'
+    let x = 1
+    ^
+/Users/me/App/Helper.swift:4:2: error: missing argument for parameter 'count' in call
+    helper()
+    ^
+/Users/me/App/ContentView.swift:9:13: error: cannot find 'foo' in scope
+    foo()
+    ^
+
+** BUILD FAILED **
+
+The following build commands failed:
+	SwiftDriver App normal arm64 com.apple.xcode.tools.swift.compiler (in target 'App' from project 'App')
+	CompileC AppDelegate.o AppDelegate.swift normal arm64 (in target 'App' from project 'App')
+(2 failures)

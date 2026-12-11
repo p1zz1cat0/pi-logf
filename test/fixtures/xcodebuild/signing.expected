@@ -1,0 +1,3 @@
+auto: xcodebuild · signing.log · 5 lines (pass script to override)
+1 error · BUILD FAILED
+L3 Signing for "App" requires a development team. Select a development team in the project editor.

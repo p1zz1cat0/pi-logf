@@ -1,0 +1,10 @@
+Test Suite 'FooTests' started at 2026-12-11 10:00:00 +0000
+Test Case '-[AppTests.FooTests testBar]' started.
+/Users/me/AppTests/FooTests.swift:42: error: -[AppTests.FooTests testBar] : XCTAssertEqual failed: ("1") is not equal to ("2") -
+Test Case '-[AppTests.FooTests testBar]' failed (0.001 seconds).
+Test Suite 'FooTests' failed at 2026-12-11 10:00:01 +0000.
+
+Failing tests:
+	AppTests.FooTests.testBar()
+
+** TEST FAILED **

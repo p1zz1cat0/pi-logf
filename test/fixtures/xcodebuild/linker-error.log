@@ -1,0 +1,16 @@
+Ld /Users/me/App/build/App.app/App normal (in target 'App' from project 'App')
+    cd /Users/me/App
+    /usr/bin/clang -target arm64-apple-ios17.0 -o App FooService.o main.o
+Undefined symbols for architecture arm64:
+  "_OBJC_CLASS_$_FooService", referenced from:
+      _FooService in FooService.o
+  "_bar", referenced from:
+      _main in main.o
+ld: symbol(s) not found for architecture arm64
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+
+** BUILD FAILED **
+
+The following build commands failed:
+	Ld /Users/me/App/build/App.app/App normal (in target 'App' from project 'App')
+(1 failure)

@@ -1,0 +1,47 @@
+{
+  "name": "pi-logf",
+  "version": "0.1.2",
+  "description": "Log filtering runtime for Pi with stats, survey, presets, and PNG plotting",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "logf"
+  ],
+  "files": [
+    "index.ts",
+    "runner.ts",
+    "helpers.ts",
+    "survey.ts",
+    "tsconfig.json",
+    "worker-entry.ts",
+    "plot",
+    "bin",
+    "skills",
+    "preset"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  },
+  "scripts": {
+    "build:plot": "mkdir -p bin && cd plot && CGO_ENABLED=0 GOOS=darwin GOARCH=arm64 go build -trimpath -ldflags='-s -w' -o ../bin/pi-logf-plot-darwin-arm64 . && CGO_ENABLED=0 GOOS=darwin GOARCH=amd64 go build -trimpath -ldflags='-s -w' -o ../bin/pi-logf-plot-darwin-x64 . && CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -ldflags='-s -w' -o ../bin/pi-logf-plot-linux-arm64 . && CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -ldflags='-s -w' -o ../bin/pi-logf-plot-linux-x64 . && CGO_ENABLED=0 GOOS=windows GOARCH=arm64 go build -trimpath -ldflags='-s -w' -o ../bin/pi-logf-plot-win32-arm64.exe . && CGO_ENABLED=0 GOOS=windows GOARCH=amd64 go build -trimpath -ldflags='-s -w' -o ../bin/pi-logf-plot-win32-x64.exe .",
+    "test": "tsc && node --test test/*.test.ts && (cd plot && go test ./...)"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

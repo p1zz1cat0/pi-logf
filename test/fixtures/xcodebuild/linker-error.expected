@@ -1,0 +1,6 @@
+auto: xcodebuild · linker-error.log · 16 lines (pass script to override)
+0 errors · 2 undefined symbols · BUILD FAILED
+linker: "_OBJC_CLASS_$_FooService", referenced from: _FooService in FooService.o
+linker: "_bar", referenced from: _main in main.o
+failed commands:
+- Ld /Users/me/App/build/App.app/App normal [App / App]

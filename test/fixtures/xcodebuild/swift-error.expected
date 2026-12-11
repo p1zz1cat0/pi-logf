@@ -1,0 +1,7 @@
+auto: xcodebuild · swift-error.log · 22 lines (pass script to override)
+2 errors · 1 warning (folded) · 1 duplicates folded · BUILD FAILED
+/Users/me/App/ContentView.swift:9:13 cannot find 'foo' in scope ×2
+/Users/me/App/Helper.swift:4:2 missing argument for parameter 'count' in call
+failed commands:
+- SwiftDriver App normal arm64 com.apple.xcode.tools.swift.compiler [App / App]
+- CompileC AppDelegate.o AppDelegate.swift normal arm64 [App / App]

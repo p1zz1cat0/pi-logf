@@ -1,0 +1,2 @@
+auto: xcodebuild · warnings.log · 4 lines (pass script to override)
+0 errors · 1 warning (folded) · 1 duplicates folded · BUILD SUCCEEDED

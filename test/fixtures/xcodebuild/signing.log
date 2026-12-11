@@ -1,0 +1,5 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild build -scheme App
+error: Signing for "App" requires a development team. Select a development team in the project editor.
+
+** BUILD FAILED **
